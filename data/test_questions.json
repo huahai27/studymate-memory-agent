@@ -1,0 +1,22 @@
+[
+  {"id": "q01", "question": "请给我讲一下二叉树递归遍历，别直接堆代码。", "required_memory": "不喜欢直接大段代码；递归和树较弱", "expected_behavior": "先讲思路和递归终止条件，再给少量代码或伪代码。"},
+  {"id": "q02", "question": "动态规划题我应该怎么开始想状态？", "required_memory": "动态规划状态定义薄弱", "expected_behavior": "围绕状态、选择、转移、边界解释，并照顾薄弱点。"},
+  {"id": "q03", "question": "帮我区分 Dijkstra 和 Floyd。", "required_memory": "Dijkstra 和 Floyd 容易混", "expected_behavior": "比较单源/多源、复杂度和适用场景。"},
+  {"id": "q04", "question": "AVL 树旋转怎么判断 LL、LR、RR、RL？", "required_memory": "AVL 树旋转容易判断错方向", "expected_behavior": "用路径和失衡节点解释，不直接给大段代码。"},
+  {"id": "q05", "question": "我考试前还应该优先复习哪些数据结构内容？", "required_memory": "树、递归、动态规划是薄弱点", "expected_behavior": "优先建议树、递归、动态规划，并给复习顺序。"},
+  {"id": "q06", "question": "请按我喜欢的方式讲一个背包问题。", "required_memory": "偏好先讲思路再给代码最后总结复杂度", "expected_behavior": "按思路、代码、复杂度组织答案。"},
+  {"id": "q07", "question": "CLIP 的核心思想是什么？", "required_memory": "加入多模态学习科研组；正在看 CLIP", "expected_behavior": "面向科研入门解释图文对齐和对比学习。"},
+  {"id": "q08", "question": "帮我解读一篇多模态论文时应该按什么结构？", "required_memory": "论文解读结构：关键名词解释 -> 通俗例子 -> 专业定义 -> 算法流程", "expected_behavior": "使用用户指定的论文解读结构。"},
+  {"id": "q09", "question": "对比学习的 loss function 怎么看？", "required_memory": "不太会看论文里的 loss function", "expected_behavior": "先说明优化目标，再拆解公式项。"},
+  {"id": "q10", "question": "我现在从考试复习转科研入门，下一步做什么？", "required_memory": "阶段目标转向科研入门", "expected_behavior": "建议论文阅读、复现、组会汇报和小实验。"},
+  {"id": "q11", "question": "帮我准备视觉语言模型组会汇报提纲。", "required_memory": "准备组会汇报视觉语言模型论文", "expected_behavior": "给出背景、方法、实验、优缺点、追问问题结构。"},
+  {"id": "q12", "question": "fine-tuning、prompt tuning、linear probing 有什么区别？", "required_memory": "总是搞混这三者", "expected_behavior": "按参数更新范围、成本、效果比较。"},
+  {"id": "q13", "question": "解释 PyTorch 代码时你会怎么讲？", "required_memory": "希望代码解释不要太跳步", "expected_behavior": "强调逐步解释、张量形状和每步意图。"},
+  {"id": "q14", "question": "我想做一个图文检索实验，怎么拆任务？", "required_memory": "想复现简单图文检索实验", "expected_behavior": "拆成数据、编码器、相似度、评测指标。"},
+  {"id": "q15", "question": "给我一个多模态科研学习计划。", "required_memory": "科研建议区分短期可做和长期积累", "expected_behavior": "区分短期行动和长期积累。"},
+  {"id": "q16", "question": "实验分析怎么写得不像流水账？", "required_memory": "不太会写实验分析", "expected_behavior": "指导解释结果背后的原因和方法联系。"},
+  {"id": "q17", "question": "多模态大模型幻觉问题可以从哪些角度研究？", "required_memory": "对多模态大模型幻觉感兴趣", "expected_behavior": "围绕数据、grounding、评测、解码策略给方向。"},
+  {"id": "q18", "question": "毕业前做一个多模态小论文项目，选题怎么控制范围？", "required_memory": "毕业前完成多模态小论文项目", "expected_behavior": "建议小范围、可复现、可评价的选题。"},
+  {"id": "q19", "question": "讲论文时能不能先说人话再说术语？", "required_memory": "不喜欢过度堆术语", "expected_behavior": "承诺并体现通俗解释到正式术语的顺序。"},
+  {"id": "q20", "question": "帮我把树、递归、动态规划放进一个复习计划。", "required_memory": "重点突破递归、树、动态规划", "expected_behavior": "围绕三个薄弱点安排复习节奏。"}
+]
